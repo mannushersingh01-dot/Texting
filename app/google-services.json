@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245026669965",
+    "project_id": "texting-4573c",
+    "storage_bucket": "texting-4573c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245026669965:android:cb4ad51fb35e1435d3a9c4",
+        "android_client_info": {
+          "package_name": "com.example.texting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDApSGLedQ2TTAjYl7fA4lor4Ss5qGdbXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

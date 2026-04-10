@@ -14,6 +14,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.example.texting.ui.theme.TextingTheme
 import com.example.texting.uistr.ChatScreen
 import com.example.texting.viewmodel.ChatViewModel
 import com.google.firebase.FirebaseApp
@@ -40,6 +41,7 @@ class MainActivity : ComponentActivity() {
 
 
         setContent {
+            TextingTheme {
 
             var currentUser by remember { mutableStateOf("") }
             var otherUser by remember { mutableStateOf("") }
@@ -113,5 +115,5 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
-}
+}}
 
